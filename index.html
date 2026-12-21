@@ -56,7 +56,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--vino);outline-offse
 
 <main>
 <section class="vista activa" id="v1">
-  <h1>Sabía que me robarías la idea pero mejor disfruta esto</h1>
+  <h1>Sabía que me robarías la idea pero mejor disfruta esto.</h1>
   <button class="boton" id="gatillo">Presioname hasta reventar</button>
 </section>
 
@@ -65,13 +65,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--vino);outline-offse
     <h2>Para ti, con todo lo que he ido guardando</h2>
     <p>Mi amor:</p>
     <p>Llevo tiempo intentando explicar lo que siento por ti, y cada vez que empiezo descubro que las palabras se quedan cortas. No es que me falten; es que hay demasiado. Se ha ido juntando poco a poco, en silencio, hasta que un día me di cuenta de que ya no cabía en mí. Por eso decidí escribirlo, aunque sea de manera imperfecta.</p>
-    <p>Todo este cariño no apareció de golpe. Se fue construyendo con cosas pequeñas: la forma en que dices mi nombre "Marquito" aunque "amor" me encanta más, tus mensajes cuando el día pesa, esa risa que te sale antes de terminar de contar algo. Quizá tú no las notes, pero yo las he guardado una por una, como quien junta piedritas bonitas en el bolsillo y de pronto descubre que carga un tesoro.</p>
+    <p>Te amo mucho y eso es algo de lo que me eh dado cuenta, no sé por qué me vez como si me aguantaras toda una vida juntos jsjsjs, Te amo me encantas. Esos ojitos que se hacen chiquitos al sonreír y ese brillo tan único que tienen, es como si me perdiera entre tantas galaxias y tantos mundos.</p>
     <p>Me encanta cómo miras las cosas que te importan. Me encanta esa mezcla tuya de fuerza y delicadeza, y que sigas adelante incluso cuando dudas de ti. A veces quisiera prestarte mis ojos un momento, solo para que vieras lo que yo veo: alguien que ilumina sin proponérselo y que merece toda la ternura que da.</p>
-    <p>También te quiero por la calma que traes. Contigo no tengo que fingir que todo está bien ni demostrar nada. Puedo llegar con cansancio, con miedo o con ideas absurdas, y encuentro un lugar donde quedarme. Esa confianza no se compra ni se improvisa. Es un regalo, y pienso cuidarlo.</p>
-    <p>No voy a prometerte que todos los días serán perfectos. Habrá malentendidos, prisas y momentos en que no sepa qué decir. Pero sí puedo prometerte que voy a escuchar, que voy a pedir perdón cuando me equivoque y que voy a elegir entenderte antes que tener la razón. Quiero un amor que se note en los actos, sobre todo en los días comunes.</p>
+    <p>Tenemos un humor que nos conecta perfectamente pero sigo sin entender porque no quieres que te marque con mi esencia en tus pies JAJAJA, dejate te va encantar, tengo unas ganotas de comerte a besos pero no te entiendooooooooo, aún así se seguirá intentando. Hacen que me den ganas de estar recostados, abrazados, escuchar el latir de tu corazón cuándo estamos por dormir.</p>
     <p>Quiero seguir celebrando tus logros como si fueran fiesta nacional, acompañarte cuando algo salga mal y compartir contigo comidas, caminatas, canciones y silencios. Quiero conocer las versiones de ti que todavía no existen, y que sepas que ahí habrá alguien con muchas ganas de quererlas.</p>
     <p>Si te preguntas por qué hay tanto amor acumulado, la respuesta es sencilla: porque cada día me das un motivo nuevo y ninguno de los anteriores se ha ido. Se suman, se quedan y crecen. Y aunque intento entregártelo en abrazos, en detalles y en atención, siempre me sobra un poco para mañana.</p>
-    <p>Así que aquí está una parte. Recíbela sin prisa y sin la obligación de responder nada. Solo quiero que, la próxima vez que dudes de cuánto vales, recuerdes que hay alguien que piensa en ti y sonríe.</p>
+    <p>Así que aquí está una parte. Recíbela sin prisa y sin la obligación de responder nada. Solo quiero que, recuerdes que hay alguien que piensa en ti y sonríe. Alguien que te ama profundamente.</p>
     <p>Te amo. Me encantas. Y todavía me falta mucho por decirte.</p>
     <p>Siempre contigo.</p>
     <div class="fin"><button class="boton" data-ir="3">Ya casi</button></div>
@@ -95,15 +94,15 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--vino);outline-offse
 </div>
 
 <script>
-// ===== PERSONALIZA AQUÍ =====
-const YOUTUBE_ID = "https://www.youtube.com/embed/Ar48yzjn1PE?si=lSuPoY9YBqTWLl3l"; // opcional: ID del video, para incrustarlo si falta el mp3
+
+const YOUTUBE_ID = "https://www.youtube.com/embed/Ar48yzjn1PE?si=lSuPoY9YBqTWLl3l";
 const TARJETAS = [
-  ["assets/foto1.jpeg", "Tu sonrisa me arregla el día."],
-  ["assets/foto2.jpeg", "Contigo hasta lo simple es especial."],
-  ["assets/foto3.jpeg", "Gracias por ser mi lugar tranquilo."],
-  ["assets/foto4.jpeg", "Te elegiría otra vez."]
+  ["assets/foto1.jpeg", "Tu sonrisa me arregla el día, pero sería mejor si te dejas marcar por mí."],
+  ["assets/foto2.jpeg", "Como te pinches amo, te voy a preñar jajaja."],
+  ["assets/foto3.jpeg", "Las tardes contigo son mágicas y especiales."],
+  ["assets/foto4.jpeg", "En un universo tan inmenso teniamos una probabilidad mínima de encontrarnos, pero aquí estamos juntos."]
 ];
-// ============================
+
 const $ = s => document.querySelector(s);
 let step = 1, clics = 0;
 
@@ -114,7 +113,7 @@ function ir(n) {
 }
 document.querySelectorAll('[data-ir]').forEach(b => b.onclick = () => ir(+b.dataset.ir));
 
-// Fondo
+
 for (let i = 0; i < 24; i++) {
   const s = document.createElement('span');
   s.className = 'flota';
@@ -123,7 +122,7 @@ for (let i = 0; i < 24; i++) {
   $('#fondo').append(s);
 }
 
-// Vista 1
+
 function chispas(total) {
   const r = $('#gatillo').getBoundingClientRect();
   for (let i = 0; i < total; i++) {
@@ -148,7 +147,6 @@ $('#gatillo').onclick = e => {
   }
 };
 
-// Vista 3
 const vacio = n => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="300" height="440"><rect width="300" height="440" fill="#e8b4a6"/><text x="150" y="230" font-size="90" text-anchor="middle" fill="#fffaf2">♥</text><text x="150" y="300" font-size="24" text-anchor="middle" fill="#5b2e2b">foto ${n}</text></svg>`);
 TARJETAS.forEach(([src, msg], i) => {
   const t = document.createElement('button');
@@ -162,7 +160,6 @@ TARJETAS.forEach(([src, msg], i) => {
   $('#grid').append(t);
 });
 
-// Audio (vive fuera de las vistas)
 const musica = $('#musica');
 let silencio = false, fallo = false;
 musica.volume = .6;
